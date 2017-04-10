@@ -1,4 +1,4 @@
-![](https://github.com/AydarZaynutdinov/Project/blob/master/qq.jpg?raw=true)
+![](https://github.com/RustemNab/Quest/blob/files/qq.jpg?raw=true)
 # Квест по городу
 
 ### Инвентарь прост: команда, телефон.
@@ -30,7 +30,7 @@ Back-end:
 
 ## ER-диаграмма
 
-![ER-диаграмма](https://drive.google.com/file/d/0B-TjOUFp6oIWSDFVU2xwQkZkc2s/view?usp=sharing)
+![ER-диаграмма](https://github.com/RustemNab/Quest/blob/files/er_quest1.jpg?raw=true)
 
 ## Разработчики
 
@@ -39,3 +39,5 @@ Back-end:
 Искандер Фаляхов - Project manager, верстка
 
 Рустем Набиуллин - Десигнер, верстка
+
+(https://github.com/RustemNab/Quest/blob/files/%D0%BF%D0%BB%D0%B0%D0%BD%D0%BA%D0%B0.png?raw=true)
