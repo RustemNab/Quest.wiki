@@ -40,4 +40,4 @@ Back-end:
 
 Рустем Набиуллин - Десигнер, верстка
 
-(https://github.com/RustemNab/Quest/blob/files/%D0%BF%D0%BB%D0%B0%D0%BD%D0%BA%D0%B0.png?raw=true)
+![](https://github.com/RustemNab/Quest/blob/files/%D0%BF%D0%BB%D0%B0%D0%BD%D0%BA%D0%B0.png?raw=true)
