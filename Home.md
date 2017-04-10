@@ -30,7 +30,7 @@ Back-end:
 
 ## ER-диаграмма
 
-![ER-диаграмма](https://github.com/AydarZaynutdinov/Project/blob/master/db.png?raw=true)
+![ER-диаграмма](https://drive.google.com/file/d/0B-TjOUFp6oIWSDFVU2xwQkZkc2s/view?usp=sharing)
 
 ## Разработчики
 
