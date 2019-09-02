@@ -26,11 +26,3 @@ Back-end:
 ## ER-диаграмма
 
 ![ER-диаграмма](https://github.com/RustemNab/Quest/blob/files/er_quest1.jpg?raw=true)
-
-## Разработчики
-
-Айдар Зайнутдинов - Team leader, back-end
-
-Искандер Фаляхов - Project manager, серверная часть
-
-Рустем Набиуллин - Front-end, дизайн
